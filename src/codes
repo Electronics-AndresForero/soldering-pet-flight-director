@@ -1,0 +1,41 @@
+#define FRAME_1__NEUTRAL_PREVIEW_REV_1_HEIGHT 64
+#define FRAME_1__NEUTRAL_PREVIEW_REV_1_WIDTH 64
+
+// array size is 8192
+static const uint16_t Frame_1__Neutral_preview_rev_1[] PROGMEM  = {
+};
+
+
+#define FRAME_2__BLINK_PREVIEW_REV_1_HEIGHT 64
+#define FRAME_2__BLINK_PREVIEW_REV_1_WIDTH 64
+
+// array size is 8192
+static const uint16_t Frame_2__Blink_preview_rev_1[] PROGMEM  = {
+};
+
+#define FRAME_3__PANIC_PREVIEW_REV_1_HEIGHT 64
+#define FRAME_3__PANIC_PREVIEW_REV_1_WIDTH 64
+
+// array size is 8192
+static const uint16_t Frame_3__Panic_preview_rev_1[] PROGMEM  = {
+};
+
+#define FRAME_4__HAPPY_PREVIEW_REV_1_HEIGHT 64
+#define FRAME_4__HAPPY_PREVIEW_REV_1_WIDTH 64
+
+// array size is 8192
+static const uint16_t Frame_4__Happy_preview_rev_1[] PROGMEM  = {
+};
+
+#define FRAME_6__CHECKLIST_PREVIEW_REV_1_HEIGHT 64
+#define FRAME_6__CHECKLIST_PREVIEW_REV_1_WIDTH 64
+
+// array size is 8192
+static const uint16_t Frame_6__Checklist_preview_rev_1[] PROGMEM  = {
+};
+#define FRAME_5__HAPPY_BLINK_PREVIEW_REV_1_HEIGHT 64
+#define FRAME_5__HAPPY_BLINK_PREVIEW_REV_1_WIDTH 64
+
+// array size is 8192
+static const uint16_t Frame_5__Happy_Blink_preview_rev_1[] PROGMEM  = {
+};
